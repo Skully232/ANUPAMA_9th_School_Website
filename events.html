@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bapu School - Events</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(-45deg, #1e3c72, #2a5298, #6dd5ed, #2193b0);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    .school-name {
+      font-family: 'Pacifico', cursive;
+      font-size: 3.5em;
+      margin-top: 20px;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from {text-shadow: 0 0 10px #fff, 0 0 20px #6dd5ed;}
+      to {text-shadow: 0 0 20px #fff, 0 0 40px #2193b0;}
+    }
+
+    .admission-banner {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin: 10px 0;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {color: #ffeb3b;}
+      50% {color: #ff5722;}
+      100% {color: #ffeb3b;}
+    }
+
+    .container {
+      text-align: center;
+      padding: 50px;
+    }
+
+    .event-card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      width: 60%;
+      backdrop-filter: blur(5px);
+      transition: transform 0.3s ease;
+    }
+
+    .event-card:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="school-name"><a href="index.html">Bapu School</a></div>
+    
+    <div class="admission-banner">✨ Admissions Open ✨</div>
+
+    <h1>Upcoming Events</h1>
+
+    <div class="event-card">
+      <h2>Annual Sports Day</h2>
+      <p>Date: March 20, 2026</p>
+      <p>A day of fun, competition, and teamwork!</p>
+    </div>
+
+    <div class="event-card">
+      <h2>Science Exhibition</h2>
+      <p>Date: April 15, 2026</p>
+      <p>Students showcase innovative projects and experiments.</p>
+    </div>
+
+    <div class="event-card">
+      <h2>Graduation Ceremony</h2>
+      <p>Date: May 30, 2026</p>
+      <p>Celebrating the achievements of our graduating class.</p>
+    </div>
+  </div>
+</body>
+</html>
